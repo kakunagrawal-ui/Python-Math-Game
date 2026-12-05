@@ -1,2 +1,3 @@
 # Python-Math-Game
-A random number calculator and math quiz game with  managing scores built using python
+Test your mathematics skills with randomly generated questions and get points✨
+created by:- Kakun Agrawal using only python
